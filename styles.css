@@ -1,0 +1,355 @@
+/* basic settings */
+
+body {
+    background: #17191b;
+    font-family: "neue-haas-grotesk-text", sans-serif;
+    font-weight: 400;
+    color: #f0f2f4;
+    padding: 40px 7vmin 40px 7vmin;
+    max-width: 960px;
+    margin: 0 auto; /* center the content horizontally */
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "tosh-a", sans-serif;
+    font-weight: 700;
+    margin-top: 0;
+    letter-spacing: 0.03em;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-bottom: 14px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #d4d8dc;
+}
+
+section {
+    margin-bottom: 64px;
+}
+
+/* header and footer */
+
+header {
+    padding-bottom: 24px;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}
+
+.logo {
+    font-family: "tosh-a", sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.logo a {
+    color: #f0f2f4;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.logo a:hover {
+    color: #c8cdd2;
+}
+
+nav {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: auto auto auto;
+    justify-content: end;
+}
+
+.nav-links {
+    color: #c8cdd2;
+    text-decoration: none;
+    font-family: "neue-haas-grotesk-display", sans-serif;
+    font-size: 0.9em;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+footer {
+    background: #232629;
+    padding: 20px 24px;
+    margin-top: 64px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85em;
+    color: #9ba1a8;
+}
+
+/* hero section */
+
+#hero {
+    position: relative;
+    margin-bottom: 56px;
+}
+
+#hero img {
+    width: 100%;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 3%;
+    transform: translateY(-45%);
+    text-align: left;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.hero-label {
+    font-family: "tosh-a", sans-serif;
+    font-size: 2.1em;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.03em;
+    color: #dff2f7;
+    margin: 0;
+}
+
+.hero-text h1 {
+    font-size: 3.3em;
+    line-height: 1;
+    margin: 2px 0 18px;
+    color: #dff2f7;
+}
+
+.hero-date {
+    font-family: "tosh-a", sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 0.03em;
+    color: #dff2f7;
+    margin: 0 0 0 20px;
+}
+
+/* feature sections */
+
+.feature-section {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 40px;
+    align-items: start;
+}
+
+.feature-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* button */
+
+.button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 28px;
+    background: #6b232c;
+    color: #f0f2f4;
+    text-decoration: none;
+    font-family: "neue-haas-grotesk-display", sans-serif;
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    transition: background 0.2s ease;
+}
+
+.button:hover {
+    background: #8a2c38;
+    color: #ffffff;
+}
+
+/* album page */
+
+#album-hero {
+    position: relative;
+    margin-bottom: 56px;
+}
+
+#album-hero img {
+    width: 100%;
+    display: block;
+}
+
+#album-hero h1 {
+    position: absolute;
+    top: 5%;
+    left: 3.5%;
+    font-size: 4.4em;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    color: #0b0c0d;
+    margin: 0;
+}
+
+.album-meta {
+    color: #9ba1a8;
+    font-size: 0.95em;
+    margin-bottom: 20px;
+}
+
+#album-jacket-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+#album-jacket-container img {
+    width: 100%;
+    display: block;
+}
+
+#tracklist-section {
+    /* border-top: 1px solid #2e3236; */
+    padding-top: 48px;
+}
+
+.tracklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tracklist li {
+    font-family: "neue-haas-grotesk-display", sans-serif;
+    font-size: 1.1em;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #f0f2f4;
+    padding: 8px 0;
+}
+
+.track-number {
+    display: inline-block;
+    width: 32px;
+    color: #9ba1a8;
+}
+
+.player-container {
+    margin-top: 16px;
+}
+
+/* merch page */
+
+#merch-hero {
+    position: relative;
+    margin-bottom: 56px;
+}
+
+#merch-hero img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+}
+
+#merch-hero h1 {
+    position: absolute;
+    top: 6%;
+    left: 3.5%;
+    font-size: 3.4em;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    margin: 0;
+    text-shadow:
+        0 2px 14px rgba(0, 0, 0, 0.9),
+        0 0 28px rgba(0, 0, 0, 0.75);
+}
+
+#merch-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+    row-gap: 44px;
+}
+
+.merch-item img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.merch-item h3 {
+    font-family: "neue-haas-grotesk-display", sans-serif;
+    font-size: 1.15em;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #f0f2f4;
+}
+
+.merch-description {
+    font-size: 0.9em;
+    color: #b8bec4;
+    margin-bottom: 10px;
+}
+
+.merch-price {
+    color: #f0f2f4;
+    font-weight: 700;
+    font-size: 0.95em;
+    margin-bottom: 12px;
+}
+
+/* order form */
+
+.order-form {
+    max-width: 480px;
+}
+
+.order-form p {
+    margin: 0 0 20px;
+}
+
+.order-form label {
+    font-size: 0.9em;
+    color: #c8cdd2;
+}
+
+.order-form input,
+.order-form select {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 14px;
+    border: 1px solid #3c4046;
+    background-color: #2b2e33;
+    color: #f0f2f4;
+    font: inherit;
+}
+
+.order-form input[type="number"] {
+    max-width: 120px;
+}
+
+.order-form button.button {
+    border: none;
+    cursor: pointer;
+}

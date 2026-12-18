@@ -1,68 +1,102 @@
 <!doctype html>
+<!-- Official Merchandise | AXIOM Official Site -->
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shop official AXIOM merchandise including EMERGENCE T-shirts and tote bags.">
+    <meta name="keywords"
+        content="AXIOM band, AXIOM electronic rock music, AXIOM EMERGENCE album, music album EMERGENCE, electronic music, drum 'n' bass">
     <title>Official Merchandise | AXIOM</title>
+    <link rel="stylesheet" href="https://use.typekit.net/btn1wlx.css">
+    <link href="styles.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
     <header>
-        <h1>AXIOM Official Site</h1>
+        <div class="logo">
+            <a href="index.html">AXIOM</a>
+        </div>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="album.html">Album</a>
-            <a href="merch.html">Merchandise</a>
+            <a href="index.html" class="nav-links">HOME</a>
+            <a href="album.html" class="nav-links">ALBUM</a>
+            <a href="merch.html" class="nav-links">MERCH</a>
         </nav>
     </header>
     <main>
-        <section>
-            <h2>Official Merchandise</h2>
-            <!-- Merchandise banner will be added here. -->
-            <p>Explore the official AXIOM collection.</p>
+        <!-- merch hero -->
+        <section id="merch-hero">
+            <img src="assets/t_shirt_mockup_black.jpg" alt="AXIOM Official Merchandise">
+            <h1>OFFICIAL<br>MERCHANDISE</h1>
         </section>
+
+        <!-- apparel gallery -->
         <section>
-            <h2>Apparel</h2>
-            <!-- Product images, descriptions, and prices will be added when decided. -->
-            <article>
-                <h3>T-shirt A</h3>
-                <p>Details and price coming soon.</p>
-                <p><a href="#order">Buy Now</a></p>
-            </article>
-            <article>
-                <h3>T-shirt B</h3>
-                <p>Details and price coming soon.</p>
-                <p><a href="#order">Buy Now</a></p>
-            </article>
-            <article>
-                <h3>Hoodie A</h3>
-                <p>Details and price coming soon.</p>
-                <p><a href="#order">Buy Now</a></p>
-            </article>
-            <article>
-                <h3>Hoodie B</h3>
-                <p>Details and price coming soon.</p>
-                <p><a href="#order">Buy Now</a></p>
-            </article>
+            <h2>APPAREL</h2>
+            <div id="merch-grid">
+                <article class="merch-item">
+                    <img src="assets/t_shirt_mockup_black.jpg" alt="AXIOM T-Shirt (Black)">
+                    <h3>T-shirt (Black)</h3>
+                    <p class="merch-description">Heavyweight black cotton tee featuring the AXIOM logo on the front and
+                        EMERGENCE artwork on the back.</p>
+                    <p class="merch-price">$29.99</p>
+                    <p><a href="#order" class="button">BUY NOW</a></p>
+                </article>
+                <article class="merch-item">
+                    <img src="assets/t_shirt_mockup_white.jpg" alt="AXIOM T-Shirt (White)">
+                    <h3>T-shirt (White)</h3>
+                    <p class="merch-description">Heavyweight white cotton tee featuring the AXIOM logo on the front and
+                        EMERGENCE artwork on the back.</p>
+                    <p class="merch-price">$29.99</p>
+                    <p><a href="#order" class="button">BUY NOW</a></p>
+                </article>
+                <article class="merch-item">
+                    <img src="assets/bag_mockup_black.jpg" alt="AXIOM Tote Bag (Black)">
+                    <h3>Tote Bag (Black)</h3>
+                    <p class="merch-description">Durable black canvas tote bag printed with the EMERGENCE debut album
+                        artwork.</p>
+                    <p class="merch-price">$19.99</p>
+                    <p><a href="#order" class="button">BUY NOW</a></p>
+                </article>
+                <article class="merch-item">
+                    <img src="assets/bag_mockup_white.jpg" alt="AXIOM Tote Bag (White)">
+                    <h3>Tote Bag (White)</h3>
+                    <p class="merch-description">Durable white canvas tote bag printed with the EMERGENCE debut album
+                        artwork.</p>
+                    <p class="merch-price">$19.99</p>
+                    <p><a href="#order" class="button">BUY NOW</a></p>
+                </article>
+            </div>
         </section>
+
+        <!-- purchase form -->
         <section id="order">
-            <h2>Purchase</h2>
-            <form>
-                <p><label for="product">Product</label><br>
+            <h2>PURCHASE</h2>
+            <form class="order-form">
+                <p>
+                    <label for="product">Product</label><br>
                     <select id="product" name="product">
                         <option value="">Please select</option>
-                        <option>T-shirt</option>
-                        <option>Hoodie</option>
-                        <option>Poster</option>
-                        <option>Accessories</option>
+                        <option>T-shirt (Black)</option>
+                        <option>T-shirt (White)</option>
+                        <option>Tote Bag (Black)</option>
+                        <option>Tote Bag (White)</option>
+                        <option>Album</option>
                     </select>
                 </p>
-                <p><label for="quantity">Quantity</label><br><input type="number" id="quantity" name="quantity" min="1"
-                        value="1"></p>
-                <p><label for="Your Name">Your Name</label><br><input type="text" id="Your Name" name="Your Name"></p>
-                <p><label for="email">Email</label><br><input type="email" id="email" name="email"></p>
-                <p><button type="button" disabled>Purchase</button></p>
+                <p>
+                    <label for="quantity">Quantity</label><br>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1">
+                </p>
+                <p>
+                    <label for="your-name">Your Name</label><br>
+                    <input type="text" id="your-name" name="your-name">
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p><button type="button" class="button">PURCHASE</button></p>
             </form>
         </section>
     </main>

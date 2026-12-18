@@ -1,49 +1,82 @@
 <!doctype html>
+<!-- Album | AXIOM Official Site -->
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="EMERGENCE is the debut album by AXIOM, exploring order and chaos through Electronic Rock, Drum & Bass Rock, and Industrial Rock.">
+    <meta name="keywords"
+        content="AXIOM band, AXIOM electronic rock music, AXIOM EMERGENCE album, music album EMERGENCE, electronic music, drum 'n' bass">
     <title>EMERGENCE | AXIOM</title>
+    <link rel="stylesheet" href="https://use.typekit.net/btn1wlx.css">
+    <link href="styles.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
     <header>
-        <h1>AXIOM Official Site</h1>
+        <div class="logo">
+            <a href="index.html">AXIOM</a>
+        </div>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="album.html">Album</a>
-            <a href="merch.html">Merchandise</a>
+            <a href="index.html" class="nav-links">HOME</a>
+            <a href="album.html" class="nav-links">ALBUM</a>
+            <a href="merch.html" class="nav-links">MERCH</a>
         </nav>
     </header>
     <main>
-        <section>
-            <h2>EMERGENCE</h2>
-            <!-- Front and back cover images will be added here. -->
-            <p>Debut album · 19 March 2027</p>
-            <p>Electronic Rock / Drum &amp; Bass Rock / Industrial Rock</p>
+        <!-- album hero -->
+        <section id="album-hero">
+            <img src="assets/mockup_vynil_wide.jpg" alt="EMERGENCE Vinyl Mockup">
+            <h1>EMERGENCE</h1>
         </section>
+
+        <!-- about the album -->
         <section>
-            <h2>About the Album</h2>
+            <h2>ABOUT THE ALBUM</h2>
+            <p class="album-meta">Debut album · 19 March 2027<br>Electronic Rock / Drum &amp; Bass Rock / Industrial
+                Rock</p>
             <p>EMERGENCE explores order, chaos, complex systems, and the patterns that arise from their interaction.</p>
             <p>Discover CRITICAL MASS, a featured track from the album.</p>
+            <p><a href="merch.html#order" class="button">BUY NOW</a></p>
+            <div id="album-jacket-container">
+                <div>
+                    <img src="assets/jacket_front.jpg" alt="EMERGENCE Album Cover">
+                </div>
+                <div>
+                    <img src="assets/jacket_back.jpg" alt="EMERGENCE Album Back Cover">
+                </div>
+            </div>
         </section>
-        <section>
-            <h2>Tracklist</h2>
-            <list>
-                <li>1. CRITICAL MASS</li>
-                <li>2. CHAOS THEORY</li>
-                <li>3. ENTROPY</li>
-                <li>4. FRACTAL</li>
-                <li>5. EMERGENCE</li>
-            </list>
+
+        <!-- tracklist -->
+        <section id="tracklist-section">
+            <h2>TRACKLIST</h2>
+            <ul class="tracklist">
+                <li><span class="track-number">01</span> INITIAL CONDITIONS</li>
+                <li><span class="track-number">02</span> CHAIN REACTION</li>
+                <li><span class="track-number">03</span> CRITICAL MASS</li>
+                <li><span class="track-number">04</span> FRACTAL</li>
+                <li><span class="track-number">05</span> FALSE EQUILIBRIUM</li>
+                <li><span class="track-number">06</span> TURBULENCE</li>
+                <li><span class="track-number">07</span> PHASE SHIFT</li>
+                <li><span class="track-number">08</span> EMERGENT ORDER</li>
+            </ul>
         </section>
+
+        <!-- music player -->
         <section>
-            <h2>Get the Album</h2>
-            <!-- Streaming links and physical package image will be added here. -->
-            <p>Streaming and physical release details coming soon.</p>
-            <!-- The purchase destination has not been decided. -->
-            <p>Buy the Album — coming soon</p>
+            <h2>LISTEN</h2>
+            <div class="player-container">
+                <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media"
+                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2338467534&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+                <div
+                    style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
+                    <a href="https://soundcloud.com/takeru-okabe" title="Takeru Okabe" target="_blank"
+                        style="color: #cccccc; text-decoration: none;">Takeru Okabe</a> · <a
+                        href="https://soundcloud.com/takeru-okabe/sets/axiom" title="AXIOM" target="_blank"
+                        style="color: #cccccc; text-decoration: none;">AXIOM</a></div>
+            </div>
         </section>
     </main>
     <footer>
